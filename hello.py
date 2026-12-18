@@ -1,1 +1,2 @@
-print("Hello, GitHub! My first project.")
+print("Hello Akshaya!")
+print("My first GitHub project")
